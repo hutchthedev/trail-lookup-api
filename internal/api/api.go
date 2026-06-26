@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/brandonhutchinson/trail-lookup-api/internal/geo"
-	"github.com/brandonhutchinson/trail-lookup-api/internal/store"
+	"github.com/hutchthedev/trail-lookup-api/internal/geo"
+	"github.com/hutchthedev/trail-lookup-api/internal/store"
 )
 
 // Store is the set of spatial queries the API needs. Defining the interface

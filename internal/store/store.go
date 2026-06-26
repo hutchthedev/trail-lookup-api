@@ -9,7 +9,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/brandonhutchinson/trail-lookup-api/internal/geo"
+	"github.com/hutchthedev/trail-lookup-api/internal/geo"
 )
 
 // Trail is a trail row with its geometry already serialized to GeoJSON.

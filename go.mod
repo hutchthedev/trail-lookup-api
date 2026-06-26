@@ -1,4 +1,4 @@
-module github.com/brandonhutchinson/trail-lookup-api
+module github.com/hutchthedev/trail-lookup-api
 
 go 1.22
 

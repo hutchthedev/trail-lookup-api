@@ -9,8 +9,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/brandonhutchinson/trail-lookup-api/internal/geo"
-	"github.com/brandonhutchinson/trail-lookup-api/internal/store"
+	"github.com/hutchthedev/trail-lookup-api/internal/geo"
+	"github.com/hutchthedev/trail-lookup-api/internal/store"
 )
 
 // fakeStore implements Store with canned data, so handler tests run without a

@@ -12,8 +12,8 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/brandonhutchinson/trail-lookup-api/internal/api"
-	"github.com/brandonhutchinson/trail-lookup-api/internal/store"
+	"github.com/hutchthedev/trail-lookup-api/internal/api"
+	"github.com/hutchthedev/trail-lookup-api/internal/store"
 )
 
 func main() {
